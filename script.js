@@ -82,24 +82,39 @@ sections.forEach((section) => {
 });
 
 
-/* =========================
-   SECTION 03: 3D FLIP CARDS
-========================= */
+/* =====================================
+   SECTION 03 - FUTURISTIC 3D FLIP CARDS
+===================================== */
 
-const careerCards = document.querySelectorAll(".career-card");
+document.addEventListener("DOMContentLoaded", () => {
 
-careerCards.forEach((card) => {
+    const careerCards = document.querySelectorAll(".career-card");
 
-    const flipButtons = card.querySelectorAll(".flip-trigger");
+    careerCards.forEach((card) => {
 
-    flipButtons.forEach((button) => {
+        const flipButtons = card.querySelectorAll(".flip-trigger");
 
-        button.addEventListener("click", () => {
+        // Make sure every card starts at the front
+        card.classList.remove("is-flipped");
 
-            card.classList.toggle("is-flipped");
+        flipButtons.forEach((button) => {
+
+            button.addEventListener("click", () => {
+
+                const isFlipped = card.classList.toggle("is-flipped");
+
+                // Update accessible state
+                card.setAttribute("aria-label",
+                    isFlipped
+                        ? "Career details displayed"
+                        : "Career introduction displayed"
+                );
+
+            });
 
         });
 
     });
 
 });
+
