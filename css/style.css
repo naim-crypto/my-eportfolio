@@ -3762,4 +3762,248 @@ body {
     }
 }
 
+/* =====================================
+   SECTION 08 - PERSONAL REFLECTION
+===================================== */
+
+.personal-reflection-section {
+    position: relative;
+    padding: 120px 8%;
+    background:
+        radial-gradient(
+            circle at 10% 20%,
+            rgba(0, 255, 200, 0.07),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 90% 80%,
+            rgba(0, 180, 180, 0.06),
+            transparent 35%
+        ),
+        #07131f;
+    overflow: hidden;
+}
+
+/* Header */
+
+.reflection-header {
+    max-width: 800px;
+    margin: 0 auto 65px;
+    text-align: center;
+}
+
+.reflection-header .section-label {
+    color: #00e6c3;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.reflection-header h2 {
+    color: #ffffff;
+    font-size: clamp(32px, 5vw, 48px);
+    font-weight: 800;
+    margin: 18px 0;
+}
+
+.reflection-header h2 span {
+    color: #00e6c3;
+}
+
+.reflection-header p {
+    color: #a9bac7;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Reflection Grid */
+
+.reflection-grid {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* Reflection Card */
+
+.reflection-card {
+    position: relative;
+    padding: 32px;
+    min-height: 280px;
+    background: rgba(13, 34, 47, 0.72);
+    border: 1px solid rgba(0, 230, 195, 0.16);
+    border-radius: 18px;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.reflection-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(0, 230, 195, 0.65);
+    box-shadow: 0 15px 35px rgba(0, 230, 195, 0.09);
+}
+
+/* Card Top */
+
+.reflection-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.reflection-number {
+    color: rgba(0, 230, 195, 0.75);
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.reflection-card-top i {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #00e6c3;
+    font-size: 20px;
+    background: rgba(0, 230, 195, 0.09);
+    border: 1px solid rgba(0, 230, 195, 0.2);
+    border-radius: 13px;
+}
+
+/* Card Content */
+
+.reflection-card h3 {
+    color: #ffffff;
+    font-size: 19px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.reflection-card p {
+    color: #a9bac7;
+    font-size: 14px;
+    line-height: 1.85;
+    margin: 0;
+}
+
+/* Final Commitment Card */
+
+.reflection-commitment {
+    grid-column: 1 / -1;
+    min-height: auto;
+    background:
+        linear-gradient(
+            120deg,
+            rgba(0, 230, 195, 0.10),
+            rgba(13, 34, 47, 0.85)
+        );
+    border-color: rgba(0, 230, 195, 0.4);
+}
+
+/* Closing Statement */
+
+.reflection-closing {
+    max-width: 850px;
+    margin: 75px auto 0;
+    padding: 35px 25px;
+    text-align: center;
+}
+
+.reflection-closing > i {
+    color: #00e6c3;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.reflection-closing p {
+    color: #ffffff;
+    font-size: clamp(20px, 3vw, 27px);
+    font-weight: 600;
+    line-height: 1.7;
+}
+
+.reflection-closing p span {
+    color: #00e6c3;
+}
+
+.closing-line {
+    width: 65px;
+    height: 3px;
+    margin: 25px auto;
+    background: #00e6c3;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 230, 195, 0.6);
+}
+
+.closing-caption {
+    color: #78909f;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+    .personal-reflection-section {
+        padding: 100px 6%;
+    }
+
+    .reflection-grid {
+        gap: 18px;
+    }
+
+    .reflection-card {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 650px) {
+    .personal-reflection-section {
+        padding: 80px 6%;
+    }
+
+    .reflection-header {
+        margin-bottom: 45px;
+    }
+
+    .reflection-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .reflection-card {
+        min-height: auto;
+        padding: 25px;
+    }
+
+    .reflection-commitment {
+        grid-column: auto;
+    }
+
+    .reflection-closing {
+        margin-top: 45px;
+        padding: 25px 10px;
+    }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+    .reflection-card {
+        transition: none;
+    }
+
+    .reflection-card:hover {
+        transform: none;
+    }
+}
+
 
