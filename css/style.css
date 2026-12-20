@@ -1679,158 +1679,77 @@ body {
     }
 }
 
+
 /* =====================================
-   CAREER CARDS - FUTURISTIC GLASSMORPHISM
+   CAREER FLIP CARD - LARGER SIZE
+   REMOVE INTERNAL SCROLLBARS
 ===================================== */
 
-/* Card container */
+/* Increase overall card size */
 .career-card {
+    height: 680px;
+    min-height: 680px;
     perspective: 1500px;
-    background: transparent;
-    border: none;
-    box-shadow: none;
 }
 
-/* 3D animation */
-.career-card-inner {
-    transform-style: preserve-3d;
-    transition: transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1);
-}
-
-/* Front and back glass panels */
+/* Increase front and back space */
 .career-card-front,
 .career-card-back {
-    position: absolute;
-    isolation: isolate;
-    overflow: auto;
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
 
-    background:
-        radial-gradient(
-            circle at 90% 5%,
-            rgba(53, 205, 184, 0.15),
-            transparent 35%
-        ),
-        linear-gradient(
-            145deg,
-            rgba(25, 48, 70, 0.92),
-            rgba(11, 25, 44, 0.96)
-        );
+    /* Remove internal scrollbars */
+    overflow: hidden;
 
-    border: 1px solid rgba(53, 205, 184, 0.28);
-    backdrop-filter: blur(18px);
-    -webkit-backdrop-filter: blur(18px);
-
-    box-shadow:
-        0 15px 40px rgba(0, 0, 0, 0.25),
-        inset 0 1px 1px rgba(255, 255, 255, 0.08);
-
-    transition:
-        border-color 0.35s ease,
-        box-shadow 0.35s ease;
+    /* More comfortable spacing */
+    padding: 32px;
 }
 
-/* Glass glow on hover */
-.career-card:hover .career-card-front,
-.career-card:hover .career-card-back {
-    border-color: rgba(53, 205, 184, 0.8);
-
-    box-shadow:
-        0 0 15px rgba(53, 205, 184, 0.12),
-        0 0 35px rgba(53, 205, 184, 0.08),
-        0 20px 45px rgba(0, 0, 0, 0.3),
-        inset 0 1px 1px rgba(255, 255, 255, 0.12);
+/* Better spacing for career information */
+.career-card-back {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 14px;
 }
 
-/* Decorative glass glow */
-.career-card-front::before,
-.career-card-back::before {
-    content: "";
-    position: absolute;
-    width: 180px;
-    height: 180px;
-    top: -90px;
-    right: -70px;
-
-    background: rgba(53, 205, 184, 0.13);
-    filter: blur(55px);
-    border-radius: 50%;
-
-    pointer-events: none;
-    z-index: -1;
+/* Improve information readability */
+.flip-info {
+    margin-bottom: 4px;
 }
 
-/* Career number */
-.career-number {
-    color: #35CDB8;
-    letter-spacing: 2px;
-    font-size: 11px;
-    font-weight: 700;
-}
-
-/* Front icon */
-.career-card-front .career-icon {
-    border: 1px solid rgba(53, 205, 184, 0.25);
-    background: rgba(53, 205, 184, 0.12);
-    color: #35CDB8;
-
-    box-shadow: 0 0 25px rgba(53, 205, 184, 0.1);
-    border-radius: 16px;
-}
-
-/* Career title */
-.career-card-front h3,
-.career-card-back h3 {
-    color: #F4F8FC;
-    letter-spacing: -0.4px;
-}
-
-/* Description */
-.career-description {
-    color: #B4C3D5;
-    line-height: 1.8;
-}
-
-/* Flip button */
-.flip-trigger {
-    background: rgba(53, 205, 184, 0.09);
-    border: 1px solid rgba(53, 205, 184, 0.35);
-    color: #45DCC5;
-
-    box-shadow: inset 0 0 15px rgba(53, 205, 184, 0.04);
-}
-
-.flip-trigger:hover {
-    background: rgba(53, 205, 184, 0.18);
-    box-shadow: 0 0 20px rgba(53, 205, 184, 0.15);
-    transform: translateY(-2px);
-}
-
-/* Back information */
 .flip-info h4 {
-    font-size: 11px;
-    letter-spacing: 0.8px;
-    color: #45DCC5;
-    padding-bottom: 5px;
-    border-bottom: 1px solid rgba(53, 205, 184, 0.15);
+    font-size: 12px;
+    margin-bottom: 7px;
 }
 
 .flip-info p {
-    font-size: 12px;
-    color: #C0CCDA;
+    font-size: 13px;
     line-height: 1.7;
 }
 
-/* Back button */
+/* Keep back button at the bottom */
 .flip-back-trigger {
-    margin-top: 18px;
+    margin-top: auto;
+    flex-shrink: 0;
 }
 
-/* Mobile */
-@media (max-width: 700px) {
+/* Remove horizontal overflow */
+.career-card-inner {
+    width: 100%;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+    .career-card {
+        height: 700px;
+        min-height: 700px;
+    }
+
     .career-card-front,
     .career-card-back {
-        backdrop-filter: blur(12px);
-        -webkit-backdrop-filter: blur(12px);
+        padding: 24px;
     }
 }
 
