@@ -68,6 +68,10 @@ body {
     transition: color 0.3s ease;
 }
 
+.nav-links a.active {
+    color: var(--hero-teal);
+}
+
 .nav-links a:hover,
 .nav-links a.active {
     color: var(--hero-teal);
