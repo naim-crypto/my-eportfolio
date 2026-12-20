@@ -2429,3 +2429,373 @@ body {
     }
 }
 
+/* =====================================
+   SECTION 05 - FUTURE PROSPECTS
+===================================== */
+
+.future-prospects {
+    position: relative;
+    padding: 120px 8%;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 10% 15%,
+            rgba(0, 230, 208, 0.07),
+            transparent 32%
+        ),
+        radial-gradient(
+            circle at 90% 80%,
+            rgba(0, 130, 150, 0.07),
+            transparent 35%
+        );
+}
+
+/* Section Header */
+
+.future-header {
+    max-width: 850px;
+    margin: 0 auto 65px;
+    text-align: center;
+}
+
+.future-header .section-label {
+    color: #00e6d0;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.future-header h2 {
+    margin: 20px 0;
+    color: #f4ffff;
+    font-size: clamp(32px, 5vw, 54px);
+    line-height: 1.2;
+}
+
+.future-header h2 span {
+    display: block;
+    color: #00e6d0;
+    text-shadow: 0 0 25px rgba(0, 230, 208, 0.3);
+}
+
+.future-header p {
+    color: #a8bfc4;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Main Container */
+
+.future-container {
+    max-width: 1150px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+
+    align-items: stretch;
+}
+
+/* Future Cards */
+
+.future-card {
+    position: relative;
+    overflow: hidden;
+
+    border: 1px solid rgba(0, 230, 208, 0.18);
+    border-radius: 22px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(15, 35, 48, 0.92),
+        rgba(7, 20, 31, 0.96)
+    );
+
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.2);
+
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.future-card:hover {
+    transform: translateY(-7px);
+
+    border-color: rgba(0, 230, 208, 0.55);
+
+    box-shadow:
+        0 20px 45px rgba(0, 0, 0, 0.3),
+        0 0 25px rgba(0, 230, 208, 0.08);
+}
+
+/* Card Top */
+
+.future-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 25px 28px 15px;
+}
+
+.future-number {
+    color: #00e6d0;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.future-icon {
+    width: 42px;
+    height: 42px;
+
+    display: grid;
+    place-items: center;
+
+    border: 1px solid rgba(0, 230, 208, 0.3);
+    border-radius: 12px;
+
+    background: rgba(0, 230, 208, 0.09);
+    color: #00e6d0;
+
+    font-size: 14px;
+    font-weight: 800;
+
+    box-shadow: 0 0 18px rgba(0, 230, 208, 0.08);
+}
+
+/* Visual Area */
+
+.future-image {
+    position: relative;
+    height: 190px;
+    margin: 0 28px;
+
+    display: flex;
+    align-items: flex-end;
+
+    overflow: hidden;
+    border-radius: 14px;
+
+    background-size: cover;
+    background-position: center;
+}
+
+/* AI Visual */
+
+.ai-visual {
+    background:
+        linear-gradient(
+            0deg,
+            rgba(5, 18, 29, 0.95),
+            rgba(5, 18, 29, 0.08)
+        ),
+        url("https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1000&q=80")
+        center / cover;
+}
+
+/* Zero Trust and Cloud Visual */
+
+.cloud-visual {
+    background:
+        linear-gradient(
+            0deg,
+            rgba(5, 18, 29, 0.95),
+            rgba(5, 18, 29, 0.08)
+        ),
+        url("https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1000&q=80")
+        center / cover;
+}
+
+.future-image-content {
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+
+    padding: 22px;
+}
+
+.future-image-content span {
+    color: #00e6d0;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.future-image-content strong {
+    color: #ffffff;
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+
+/* Card Content */
+
+.future-card-content {
+    padding: 27px 28px 30px;
+}
+
+.future-tag {
+    color: #00e6d0;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.future-card-content h3 {
+    margin: 12px 0 25px;
+
+    color: #f0ffff;
+    font-size: 23px;
+    line-height: 1.4;
+}
+
+/* Information Blocks */
+
+.future-info {
+    margin-top: 23px;
+    padding-top: 20px;
+
+    border-top: 1px solid rgba(0, 230, 208, 0.14);
+}
+
+.future-info h4 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-bottom: 13px;
+
+    color: #00e6d0;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.info-symbol {
+    width: 25px;
+    height: 25px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 7px;
+    background: rgba(0, 230, 208, 0.1);
+
+    font-size: 15px;
+}
+
+.future-info p {
+    color: #a9bec5;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.future-info ul {
+    padding-left: 19px;
+    margin: 0;
+}
+
+.future-info li {
+    padding: 5px 0;
+
+    color: #a9bec5;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.future-info li::marker {
+    color: #00e6d0;
+}
+
+/* Conclusion */
+
+.future-conclusion {
+    max-width: 800px;
+    margin: 65px auto 0;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.future-conclusion p {
+    color: #a9bec5;
+    font-size: 13px;
+    line-height: 1.8;
+    text-align: center;
+    font-style: italic;
+}
+
+.conclusion-line {
+    flex: 1;
+    height: 1px;
+    min-width: 25px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(0, 230, 208, 0.5)
+    );
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+    .future-container {
+        gap: 20px;
+    }
+
+    .future-card-content {
+        padding: 23px;
+    }
+
+    .future-image {
+        height: 160px;
+        margin: 0 23px;
+    }
+
+    .future-card-content h3 {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 650px) {
+    .future-prospects {
+        padding: 85px 5%;
+    }
+
+    .future-header {
+        margin-bottom: 40px;
+    }
+
+    .future-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .future-image {
+        height: 180px;
+    }
+
+    .future-card-content {
+        padding: 25px;
+    }
+
+    .future-conclusion {
+        margin-top: 40px;
+        gap: 10px;
+    }
+
+    .future-conclusion p {
+        font-size: 12px;
+    }
+}
+
