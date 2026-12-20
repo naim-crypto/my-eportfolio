@@ -4701,4 +4701,395 @@ body {
 }
 
 
+/* =========================================
+   HERO - 3D CYBERSECURITY NETWORK CORE
+========================================= */
+
+.hero-visual {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    perspective: 1200px;
+    isolation: isolate;
+}
+
+/* MAIN SCENE */
+
+.cyber-scene {
+    position: relative;
+    width: min(460px, 90%);
+    aspect-ratio: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform-style: preserve-3d;
+    animation: sceneFloat 6s ease-in-out infinite;
+    transition: transform 0.3s ease-out;
+}
+
+@keyframes sceneFloat {
+    0%, 100% {
+        transform: translateY(0) rotateX(0deg);
+    }
+    50% {
+        transform: translateY(-13px) rotateX(3deg);
+    }
+}
+
+/* BACKGROUND GLOW */
+
+.cyber-glow {
+    position: absolute;
+    width: 65%;
+    height: 65%;
+    border-radius: 50%;
+    background: #00e6c3;
+    filter: blur(100px);
+    opacity: 0.16;
+    animation: glowPulse 4s ease-in-out infinite;
+}
+
+@keyframes glowPulse {
+    0%, 100% {
+        transform: scale(0.85);
+        opacity: 0.12;
+    }
+    50% {
+        transform: scale(1.15);
+        opacity: 0.25;
+    }
+}
+
+/* 3D ORBITAL RINGS */
+
+.cyber-orbit {
+    position: absolute;
+    width: 75%;
+    height: 75%;
+    border: 1px solid rgba(0, 230, 195, 0.35);
+    border-radius: 50%;
+    transform-style: preserve-3d;
+    box-shadow:
+        0 0 15px rgba(0, 230, 195, 0.08),
+        inset 0 0 15px rgba(0, 230, 195, 0.05);
+}
+
+.orbit-a {
+    transform: rotateX(70deg) rotateY(-15deg);
+    animation: orbitRotateA 12s linear infinite;
+}
+
+.orbit-b {
+    width: 88%;
+    height: 55%;
+    transform: rotateX(65deg) rotateY(55deg);
+    border-color: rgba(0, 180, 255, 0.4);
+    animation: orbitRotateB 16s linear infinite;
+}
+
+.orbit-c {
+    width: 60%;
+    height: 90%;
+    transform: rotateY(65deg) rotateX(15deg);
+    border-color: rgba(0, 230, 195, 0.25);
+    animation: orbitRotateC 18s linear infinite;
+}
+
+@keyframes orbitRotateA {
+    from { transform: rotateX(70deg) rotateY(-15deg) rotateZ(0deg); }
+    to { transform: rotateX(70deg) rotateY(-15deg) rotateZ(360deg); }
+}
+
+@keyframes orbitRotateB {
+    from { transform: rotateX(65deg) rotateY(55deg) rotateZ(0deg); }
+    to { transform: rotateX(65deg) rotateY(55deg) rotateZ(-360deg); }
+}
+
+@keyframes orbitRotateC {
+    from { transform: rotateY(65deg) rotateX(15deg) rotateZ(0deg); }
+    to { transform: rotateY(65deg) rotateX(15deg) rotateZ(360deg); }
+}
+
+/* CENTRAL 3D CORE */
+
+.cyber-core {
+    position: relative;
+    width: 145px;
+    height: 145px;
+    border-radius: 38%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background:
+        radial-gradient(circle at 30% 25%,
+            rgba(255,255,255,0.75),
+            transparent 18%),
+        radial-gradient(circle at 35% 25%,
+            #72ffe6 0%,
+            #18d9c0 25%,
+            #087d85 65%,
+            #073b50 100%);
+
+    border: 1px solid rgba(153, 255, 238, 0.8);
+
+    box-shadow:
+        0 0 25px rgba(0, 230, 195, 0.55),
+        0 0 70px rgba(0, 230, 195, 0.3),
+        inset -15px -20px 35px rgba(0, 20, 45, 0.55),
+        inset 10px 10px 25px rgba(255, 255, 255, 0.3);
+
+    transform: translateZ(45px) rotate(-8deg);
+    animation: coreFloat 5s ease-in-out infinite;
+}
+
+@keyframes coreFloat {
+    0%, 100% {
+        transform: translateZ(45px) rotate(-8deg) scale(1);
+    }
+    50% {
+        transform: translateZ(65px) rotate(8deg) scale(1.06);
+    }
+}
+
+/* INNER LIGHT */
+
+.core-inner-glow {
+    position: absolute;
+    width: 85%;
+    height: 85%;
+    border-radius: 35%;
+    background: linear-gradient(
+        135deg,
+        rgba(255,255,255,0.3),
+        transparent 55%
+    );
+}
+
+/* SHIELD ICON */
+
+.core-symbol {
+    position: relative;
+    z-index: 2;
+    color: #e0fff9;
+    font-size: 55px;
+    text-shadow:
+        0 0 10px #ffffff,
+        0 0 25px #00e6c3,
+        0 0 45px #00e6c3;
+    animation: shieldGlow 3s ease-in-out infinite;
+}
+
+@keyframes shieldGlow {
+    0%, 100% {
+        filter: brightness(0.9);
+    }
+    50% {
+        filter: brightness(1.5);
+    }
+}
+
+/* CIRCUIT DETAILS */
+
+.core-circuit {
+    position: absolute;
+    width: 170%;
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(160,255,240,0.6),
+        transparent
+    );
+    transform: rotate(45deg);
+}
+
+.circuit-two {
+    transform: rotate(-45deg);
+}
+
+/* FLOATING NETWORK NODES */
+
+.network-node {
+    position: absolute;
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: #8affec;
+    box-shadow:
+        0 0 10px #00e6c3,
+        0 0 25px #00e6c3;
+    z-index: 4;
+}
+
+.node-one {
+    top: 18%;
+    left: 26%;
+    animation: nodeFloat 4s ease-in-out infinite;
+}
+
+.node-two {
+    top: 30%;
+    right: 12%;
+    animation: nodeFloat 5s ease-in-out infinite 0.5s;
+}
+
+.node-three {
+    bottom: 20%;
+    left: 18%;
+    animation: nodeFloat 4.5s ease-in-out infinite 1s;
+}
+
+.node-four {
+    bottom: 24%;
+    right: 23%;
+    animation: nodeFloat 5s ease-in-out infinite 1.5s;
+}
+
+@keyframes nodeFloat {
+    0%, 100% {
+        transform: translate3d(0, 0, 20px) scale(1);
+    }
+    50% {
+        transform: translate3d(0, -18px, 40px) scale(1.5);
+    }
+}
+
+/* PARTICLES */
+
+.cyber-particles span {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: #00e6c3;
+    box-shadow: 0 0 12px #00e6c3;
+    animation: particleFloat 6s ease-in-out infinite;
+}
+
+.cyber-particles span:nth-child(1) {
+    top: 12%; left: 45%;
+}
+.cyber-particles span:nth-child(2) {
+    top: 35%; left: 5%;
+    animation-delay: 1s;
+}
+.cyber-particles span:nth-child(3) {
+    top: 70%; right: 8%;
+    animation-delay: 2s;
+}
+.cyber-particles span:nth-child(4) {
+    bottom: 8%; left: 40%;
+    animation-delay: 3s;
+}
+.cyber-particles span:nth-child(5) {
+    top: 18%; right: 25%;
+    animation-delay: 1.5s;
+}
+.cyber-particles span:nth-child(6) {
+    bottom: 30%; left: 8%;
+    animation-delay: 2.5s;
+}
+.cyber-particles span:nth-child(7) {
+    top: 55%; right: 5%;
+    animation-delay: 0.5s;
+}
+.cyber-particles span:nth-child(8) {
+    bottom: 15%; right: 40%;
+    animation-delay: 3.5s;
+}
+
+@keyframes particleFloat {
+    0%, 100% {
+        opacity: 0.2;
+        transform: translateY(0) scale(0.7);
+    }
+    50% {
+        opacity: 1;
+        transform: translateY(-25px) scale(1.5);
+    }
+}
+
+/* CYBER STATUS */
+
+.cyber-status {
+    position: absolute;
+    bottom: 8%;
+    right: 3%;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #8feee0;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    padding: 11px 15px;
+    background: rgba(7, 28, 43, 0.65);
+    border: 1px solid rgba(0, 230, 195, 0.2);
+    border-radius: 6px;
+    backdrop-filter: blur(12px);
+}
+
+.status-pulse {
+    width: 7px;
+    height: 7px;
+    background: #00e6c3;
+    border-radius: 50%;
+    box-shadow: 0 0 12px #00e6c3;
+    animation: statusBlink 1.5s ease-in-out infinite;
+}
+
+@keyframes statusBlink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.3; }
+}
+
+/* TAG LAYERING */
+
+.visual-tag {
+    z-index: 5;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .hero-visual {
+        min-height: 380px;
+    }
+
+    .cyber-scene {
+        width: min(360px, 85%);
+    }
+
+    .cyber-core {
+        width: 115px;
+        height: 115px;
+    }
+
+    .core-symbol {
+        font-size: 42px;
+    }
+
+    .cyber-status {
+        bottom: 2%;
+        right: 0;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .cyber-scene,
+    .cyber-core,
+    .cyber-orbit,
+    .cyber-glow,
+    .network-node,
+    .cyber-particles span,
+    .core-symbol,
+    .status-pulse {
+        animation: none !important;
+    }
+}
+
 
