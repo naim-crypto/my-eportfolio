@@ -118,3 +118,37 @@ document.addEventListener("DOMContentLoaded", () => {
 
 });
 
+// =====================================
+// 3D CYBER CORE - MOUSE INTERACTION
+// =====================================
+
+const cyberScene = document.querySelector(".cyber-scene");
+const heroVisual = document.querySelector(".hero-visual");
+
+if (cyberScene && heroVisual) {
+
+    heroVisual.addEventListener("mousemove", (event) => {
+
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+            return;
+        }
+
+        const rect = heroVisual.getBoundingClientRect();
+
+        const x = (event.clientX - rect.left) / rect.width;
+        const y = (event.clientY - rect.top) / rect.height;
+
+        const rotateY = (x - 0.5) * 14;
+        const rotateX = (0.5 - y) * 14;
+
+        cyberScene.style.transform =
+            `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+    });
+
+    heroVisual.addEventListener("mouseleave", () => {
+        cyberScene.style.transform = "";
+    });
+
+}
+
+
