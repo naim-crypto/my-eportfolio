@@ -1919,4 +1919,408 @@ body {
     }
 }
 
+/* =====================================
+   SECTION 04 - MY CAREER DIRECTION
+===================================== */
+
+.career-direction {
+    position: relative;
+    padding: 120px 8%;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle at 85% 15%,
+            rgba(0, 220, 200, 0.08),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 10% 80%,
+            rgba(0, 130, 150, 0.08),
+            transparent 35%
+        );
+}
+
+/* Section Header */
+
+.direction-header {
+    max-width: 850px;
+    margin: 0 auto 65px;
+    text-align: center;
+}
+
+.section-label,
+.direction-tag {
+    color: #00e6d0;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.direction-header h2 {
+    margin: 20px 0;
+    color: #f4ffff;
+    font-size: clamp(32px, 5vw, 54px);
+    line-height: 1.2;
+}
+
+.direction-header h2 span {
+    display: block;
+    color: #00e6d0;
+    text-shadow: 0 0 25px rgba(0, 230, 208, 0.3);
+}
+
+.direction-header p {
+    color: #a8bfc4;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Main Content */
+
+.direction-content {
+    max-width: 1150px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+/* Glass Cards */
+
+.direction-card {
+    position: relative;
+    display: grid;
+    grid-template-columns: 65px 1fr;
+    gap: 25px;
+    padding: 40px;
+    border: 1px solid rgba(0, 230, 208, 0.16);
+    border-radius: 22px;
+    background: linear-gradient(
+        135deg,
+        rgba(15, 35, 48, 0.85),
+        rgba(7, 20, 31, 0.92)
+    );
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.2);
+    transition: transform 0.35s ease,
+                border-color 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+.direction-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(0, 230, 208, 0.45);
+    box-shadow:
+        0 15px 45px rgba(0, 0, 0, 0.3),
+        0 0 25px rgba(0, 230, 208, 0.07);
+}
+
+.direction-number {
+    color: rgba(0, 230, 208, 0.55);
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.direction-card-content {
+    min-width: 0;
+}
+
+.direction-card h3 {
+    margin: 12px 0 20px;
+    color: #f0ffff;
+    font-size: 25px;
+}
+
+.direction-card p {
+    color: #a9bec5;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+/* Career Focus */
+
+.career-focus {
+    grid-template-columns: 65px 1fr 240px;
+    align-items: center;
+}
+
+.focus-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.focus-circle {
+    width: 190px;
+    height: 190px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(0, 230, 208, 0.4);
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(0, 230, 208, 0.13),
+        rgba(0, 230, 208, 0.02) 70%
+    );
+    box-shadow:
+        0 0 35px rgba(0, 230, 208, 0.12),
+        inset 0 0 25px rgba(0, 230, 208, 0.08);
+}
+
+.focus-shield {
+    color: #00e6d0;
+    font-size: 42px;
+    margin-bottom: 10px;
+    font-style: normal;
+    text-shadow: 0 0 20px rgba(0, 230, 208, 0.6);
+}
+
+.focus-circle span {
+    color: #a9bec5;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.focus-circle strong {
+    color: #00e6d0;
+    font-size: 16px;
+    letter-spacing: 2px;
+}
+
+/* Academic Foundation */
+
+.academic-highlight {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-top: 28px;
+    padding: 20px;
+    border-radius: 14px;
+    border: 1px solid rgba(0, 230, 208, 0.18);
+    background: rgba(0, 230, 208, 0.045);
+}
+
+.academic-icon {
+    width: 55px;
+    height: 55px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: rgba(0, 230, 208, 0.12);
+    color: #00e6d0;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.academic-highlight div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.academic-highlight strong {
+    color: #edffff;
+    font-size: 14px;
+}
+
+.academic-highlight small {
+    color: #9bb4bc;
+    font-size: 12px;
+}
+
+/* Technology Grid */
+
+.technology-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 28px 0 20px;
+}
+
+.technology-item {
+    min-height: 125px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 18px;
+    border: 1px solid rgba(0, 230, 208, 0.14);
+    border-radius: 15px;
+    background: rgba(0, 230, 208, 0.035);
+    transition: 0.3s ease;
+}
+
+.technology-item:hover {
+    transform: translateY(-5px);
+    border-color: rgba(0, 230, 208, 0.5);
+    background: rgba(0, 230, 208, 0.08);
+}
+
+.tech-symbol {
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 12px;
+    border-radius: 9px;
+    background: rgba(0, 230, 208, 0.13);
+    color: #00e6d0;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.technology-item strong {
+    color: #eaffff;
+    font-size: 14px;
+}
+
+.technology-item small {
+    margin-top: 5px;
+    color: #8faab2;
+    font-size: 11px;
+}
+
+.technology-note {
+    font-size: 12px !important;
+    color: #7899a2 !important;
+    font-style: italic;
+}
+
+/* Career Goals Timeline */
+
+.goal-timeline {
+    position: relative;
+    margin-top: 30px;
+    padding-left: 28px;
+}
+
+.goal-timeline::before {
+    content: "";
+    position: absolute;
+    top: 8px;
+    bottom: 25px;
+    left: 6px;
+    width: 1px;
+    background: linear-gradient(
+        to bottom,
+        #00e6d0,
+        rgba(0, 230, 208, 0.1)
+    );
+}
+
+.goal-item {
+    position: relative;
+    margin-bottom: 38px;
+}
+
+.goal-marker {
+    position: absolute;
+    top: 5px;
+    left: -28px;
+    width: 13px;
+    height: 13px;
+    border: 2px solid #00e6d0;
+    border-radius: 50%;
+    background: #0b1b29;
+    box-shadow: 0 0 12px rgba(0, 230, 208, 0.5);
+}
+
+.goal-details > span {
+    color: #00e6d0;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.goal-details h4 {
+    margin: 10px 0 15px;
+    color: #efffff;
+    font-size: 19px;
+}
+
+.goal-details ul {
+    padding-left: 18px;
+    margin: 0;
+}
+
+.goal-details li {
+    padding: 5px 0;
+    color: #a9bec5;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+    .career-focus {
+        grid-template-columns: 55px 1fr;
+    }
+
+    .focus-visual {
+        grid-column: 2;
+        justify-content: flex-start;
+        margin-top: 15px;
+    }
+
+    .focus-circle {
+        width: 150px;
+        height: 150px;
+    }
+
+    .technology-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .career-direction {
+        padding: 85px 5%;
+    }
+
+    .direction-header {
+        margin-bottom: 40px;
+    }
+
+    .direction-card,
+    .career-focus {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 25px 22px;
+    }
+
+    .direction-number {
+        font-size: 24px;
+    }
+
+    .direction-card h3 {
+        font-size: 21px;
+    }
+
+    .focus-visual {
+        grid-column: 1;
+        justify-content: center;
+    }
+
+    .technology-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .technology-item {
+        min-height: 115px;
+        padding: 14px;
+    }
+
+    .academic-highlight {
+        align-items: flex-start;
+        padding: 15px;
+    }
+}
+
 
