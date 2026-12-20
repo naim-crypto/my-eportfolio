@@ -520,3 +520,564 @@ body {
         transition-duration: 0.01ms !important;
     }
 }
+
+/* =========================
+   SECTION 02: ABOUT ME
+========================= */
+
+.about-section {
+    position: relative;
+    padding: 110px 10%;
+    background:
+        radial-gradient(
+            circle at 5% 30%,
+            rgba(53, 205, 184, 0.07),
+            transparent 30%
+        ),
+        #0B1425;
+    overflow: hidden;
+}
+
+.about-container {
+    max-width: 1250px;
+    margin: auto;
+}
+
+/* Section Heading */
+
+.about-heading {
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.about-label,
+.content-label {
+    color: #35CDB8;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.about-heading h2 {
+    color: #F4F7FB;
+    font-size: clamp(38px, 5vw, 55px);
+    margin: 15px 0;
+}
+
+.about-heading h2 span,
+.subsection-heading h3 span {
+    color: #35CDB8;
+}
+
+.about-heading p,
+.subsection-heading > p {
+    color: #A5B2C5;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Main Layout */
+
+.about-main {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 55px;
+    align-items: center;
+}
+
+/* Profile Card */
+
+.about-profile {
+    background: rgba(20, 36, 58, 0.75);
+    border: 1px solid rgba(53, 205, 184, 0.18);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.35s ease;
+}
+
+.about-profile:hover {
+    border-color: #35CDB8;
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(53, 205, 184, 0.08);
+}
+
+/* Cybersecurity Illustration */
+
+.cyber-illustration {
+    position: relative;
+    height: 280px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle,
+            rgba(53, 205, 184, 0.17),
+            transparent 65%
+        ),
+        #101C30;
+}
+
+.cyber-circle {
+    position: absolute;
+    border: 1px solid rgba(53, 205, 184, 0.25);
+    border-radius: 50%;
+}
+
+.circle-one {
+    width: 170px;
+    height: 170px;
+}
+
+.circle-two {
+    width: 220px;
+    height: 220px;
+    border-style: dashed;
+    animation: aboutRotate 35s linear infinite;
+}
+
+.circle-three {
+    width: 270px;
+    height: 270px;
+    border-color: rgba(53, 205, 184, 0.10);
+}
+
+.cyber-shield {
+    position: relative;
+    width: 105px;
+    height: 125px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    clip-path: polygon(
+        50% 0%, 95% 18%, 88% 68%,
+        50% 100%, 12% 68%, 5% 18%
+    );
+    background: linear-gradient(
+        145deg,
+        #8BE9DC,
+        #159E91 55%,
+        #0A4651
+    );
+    filter: drop-shadow(0 0 25px rgba(53, 205, 184, 0.6));
+    animation: aboutFloat 5s ease-in-out infinite;
+    z-index: 2;
+}
+
+.shield-inner {
+    color: #08202B;
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.cyber-node {
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #8BE9DC;
+    box-shadow: 0 0 15px #35CDB8;
+}
+
+.node-one {
+    top: 45px;
+    left: 22%;
+}
+
+.node-two {
+    top: 85px;
+    right: 18%;
+}
+
+.node-three {
+    bottom: 55px;
+    left: 30%;
+}
+
+.node-four {
+    bottom: 40px;
+    right: 28%;
+}
+
+.cyber-line {
+    position: absolute;
+    height: 1px;
+    background: rgba(53, 205, 184, 0.45);
+}
+
+.line-one {
+    width: 100px;
+    top: 90px;
+    left: 15%;
+    transform: rotate(25deg);
+}
+
+.line-two {
+    width: 100px;
+    bottom: 85px;
+    right: 12%;
+    transform: rotate(-25deg);
+}
+
+.cyber-code {
+    position: absolute;
+    color: rgba(139, 233, 220, 0.65);
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.code-one {
+    top: 25px;
+    right: 15%;
+}
+
+.code-two {
+    bottom: 20px;
+    left: 15%;
+}
+
+/* Profile Information */
+
+.profile-info {
+    padding: 25px;
+}
+
+.profile-status {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #8BE9DC;
+    font-size: 9px;
+    letter-spacing: 1.3px;
+}
+
+.status-indicator {
+    width: 7px;
+    height: 7px;
+    background: #35CDB8;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #35CDB8;
+}
+
+.profile-info h3 {
+    color: #F4F7FB;
+    font-size: 25px;
+    margin: 18px 0 5px;
+}
+
+.profile-info p {
+    color: #A5B2C5;
+    font-size: 13px;
+    margin: 0;
+}
+
+.profile-divider {
+    height: 1px;
+    background: rgba(139, 233, 220, 0.15);
+    margin: 20px 0;
+}
+
+.profile-location {
+    color: #77879D;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+/* Biography and Education */
+
+.about-details {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.about-biography h3 {
+    color: #F4F7FB;
+    font-size: 27px;
+    margin: 12px 0 15px;
+}
+
+.about-biography p {
+    color: #A5B2C5;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.education-card {
+    padding: 24px;
+    background: rgba(20, 36, 58, 0.65);
+    border: 1px solid rgba(53, 205, 184, 0.18);
+    border-radius: 12px;
+}
+
+.education-content {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.education-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #35CDB8;
+    background: rgba(53, 205, 184, 0.12);
+    border-radius: 10px;
+    font-size: 24px;
+}
+
+.education-content h4 {
+    color: #F4F7FB;
+    font-size: 15px;
+    margin: 0 0 7px;
+}
+
+.education-content p {
+    color: #A5B2C5;
+    font-size: 12px;
+    margin: 0 0 7px;
+}
+
+.education-content span {
+    color: #35CDB8;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+/* Subsections */
+
+.about-subsection {
+    margin-top: 100px;
+}
+
+.subsection-heading {
+    margin-bottom: 30px;
+}
+
+.subsection-heading h3 {
+    color: #F4F7FB;
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+/* Interest Cards */
+
+.interest-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.interest-card {
+    min-height: 215px;
+    padding: 25px 20px;
+    background: rgba(20, 36, 58, 0.65);
+    border: 1px solid rgba(53, 205, 184, 0.13);
+    border-radius: 12px;
+    transition: 0.35s ease;
+}
+
+.interest-card:hover {
+    transform: translateY(-7px);
+    border-color: #35CDB8;
+    box-shadow: 0 12px 30px rgba(53, 205, 184, 0.09);
+}
+
+.interest-icon {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #35CDB8;
+    background: rgba(53, 205, 184, 0.12);
+    border-radius: 10px;
+    font-size: 25px;
+}
+
+.interest-card h4 {
+    color: #F4F7FB;
+    font-size: 15px;
+    margin: 20px 0 10px;
+}
+
+.interest-card p {
+    color: #A5B2C5;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.interest-card > span {
+    display: block;
+    margin-top: 20px;
+    color: #35CDB8;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+/* Technical Skills */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.skill-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background: rgba(20, 36, 58, 0.65);
+    border: 1px solid rgba(53, 205, 184, 0.13);
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-4px);
+    border-color: #35CDB8;
+    background: rgba(25, 55, 69, 0.8);
+}
+
+.skill-symbol {
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #35CDB8;
+    background: rgba(53, 205, 184, 0.12);
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.skill-card h4 {
+    color: #F4F7FB;
+    font-size: 13px;
+    margin: 0 0 5px;
+}
+
+.skill-card p {
+    color: #8D9DB2;
+    font-size: 11px;
+    margin: 0;
+}
+
+/* Animations */
+
+@keyframes aboutFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes aboutRotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Responsive Design */
+
+@media (max-width: 1000px) {
+    .about-section {
+        padding-left: 7%;
+        padding-right: 7%;
+    }
+
+    .about-main {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .interest-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .about-section {
+        padding: 85px 6%;
+    }
+
+    .about-main {
+        grid-template-columns: 1fr;
+    }
+
+    .about-profile {
+        max-width: 480px;
+        width: 100%;
+        margin: auto;
+    }
+
+    .about-details {
+        margin-top: 15px;
+    }
+
+    .about-subsection {
+        margin-top: 75px;
+    }
+
+    .interest-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .interest-card {
+        padding: 18px 14px;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .subsection-heading h3 {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 420px) {
+    .interest-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .education-content {
+        align-items: flex-start;
+    }
+
+    .cyber-illustration {
+        height: 240px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .cyber-circle,
+    .cyber-shield {
+        animation: none;
+    }
+
+    .interest-card,
+    .skill-card,
+    .about-profile {
+        transition: none;
+    }
+}
+
