@@ -33,3 +33,51 @@ document.querySelectorAll(".nav-links a").forEach((link) => {
         navLinks.classList.remove("open");
     });
 });
+
+/* =========================
+   ACTIVE NAVIGATION ON SCROLL
+========================= */
+
+const sections = document.querySelectorAll(
+    "#home, #about, #career, #portfolio, #contact"
+);
+
+const navigationLinks = document.querySelectorAll(
+    ".nav-links a"
+);
+
+const sectionObserver = new IntersectionObserver(
+    (entries) => {
+
+        entries.forEach((entry) => {
+
+            if (entry.isIntersecting) {
+
+                const currentId = entry.target.getAttribute("id");
+
+                navigationLinks.forEach((link) => {
+
+                    link.classList.remove("active");
+
+                    if (link.getAttribute("href") === "#" + currentId) {
+                        link.classList.add("active");
+                    }
+
+                });
+
+            }
+
+        });
+
+    },
+    {
+        rootMargin: "-35% 0px -55% 0px",
+        threshold: 0
+    }
+);
+
+// Observe every available section
+sections.forEach((section) => {
+    sectionObserver.observe(section);
+});
+
