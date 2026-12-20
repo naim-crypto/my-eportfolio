@@ -4562,5 +4562,143 @@ body {
     }
 }
 
+/* =====================================
+   NAVBAR - ADVANCED ANIMATIONS
+===================================== */
+
+/* 1. NAVBAR ENTRANCE */
+
+.navbar {
+    animation: navbarSlideDown 0.9s cubic-bezier(.16, 1, .3, 1) both;
+}
+
+@keyframes navbarSlideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-100%);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 2. ANIMATED UNDERLINE */
+
+.nav-links a {
+    position: relative;
+    transition:
+        color 0.35s ease,
+        text-shadow 0.35s ease;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -8px;
+    width: 0;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #00e6c3,
+        transparent
+    );
+
+    box-shadow: 0 0 10px rgba(0, 230, 195, 0.7);
+
+    transform: translateX(-50%);
+    transition: width 0.4s cubic-bezier(.16, 1, .3, 1);
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+    width: 85%;
+}
+
+/* 3. NEON GLOW ON ACTIVE MENU */
+
+.nav-links a.active {
+    color: #00e6c3;
+
+    text-shadow:
+        0 0 8px rgba(0, 230, 195, 0.5),
+        0 0 18px rgba(0, 230, 195, 0.2);
+
+    transition: all 0.35s ease;
+}
+
+/* 4. GLASS NAVBAR LIGHT EFFECT */
+
+.navbar::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 45%;
+    height: 1px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(0, 230, 195, 0.8),
+        transparent
+    );
+
+    animation: glassLightSweep 7s ease-in-out infinite;
+    pointer-events: none;
+}
+
+@keyframes glassLightSweep {
+    0%, 65% {
+        left: -100%;
+    }
+
+    100% {
+        left: 120%;
+    }
+}
+
+/* 5. LOGO HOVER ANIMATION */
+
+.logo {
+    transition: transform 0.35s ease, text-shadow 0.35s ease;
+}
+
+.logo:hover {
+    transform: translateY(-2px);
+    text-shadow: 0 0 15px rgba(0, 230, 195, 0.35);
+}
+
+/* 6. SUBTLE NAVBAR HOVER */
+
+.navbar {
+    transition:
+        background 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.navbar:hover {
+    background: rgba(5, 18, 31, 0.85);
+    border-bottom-color: rgba(0, 230, 195, 0.3);
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    .navbar,
+    .navbar::before,
+    .nav-links a,
+    .nav-links a::after,
+    .logo {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
 
 
