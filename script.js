@@ -39,7 +39,7 @@ document.querySelectorAll(".nav-links a").forEach((link) => {
 ========================= */
 
 const sections = document.querySelectorAll(
-    "#home, #about, #career, #career-direction, #portfolio, #contact"
+    "#home, #about, #career, #career-direction, #future-prospects, #skills-gap, #portfolio, #contact"
 );
 
 const navigationLinks = document.querySelectorAll(
