@@ -81,3 +81,43 @@ sections.forEach((section) => {
     sectionObserver.observe(section);
 });
 
+/* =========================
+   SECTION 03: EXPANDABLE CAREER CARDS
+========================= */
+
+const careerCards = document.querySelectorAll(".career-card");
+
+careerCards.forEach((card) => {
+
+    const toggleButton = card.querySelector(".career-toggle");
+    const details = card.querySelector(".career-details");
+
+    if (!toggleButton || !details) return;
+
+    toggleButton.addEventListener("click", () => {
+
+        const isExpanded =
+            toggleButton.getAttribute("aria-expanded") === "true";
+
+        // Toggle current career card
+        toggleButton.setAttribute(
+            "aria-expanded",
+            String(!isExpanded)
+        );
+
+        details.hidden = isExpanded;
+
+        // Update card appearance
+        card.classList.toggle("expanded", !isExpanded);
+
+        // Update button text
+        const buttonText = toggleButton.querySelector("span:first-child");
+
+        buttonText.textContent = isExpanded
+            ? "View Details"
+            : "Hide Details";
+
+    });
+
+});
+
