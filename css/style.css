@@ -2323,4 +2323,109 @@ body {
     }
 }
 
+/* =====================================
+   SECTION 04 - LAYOUT REFINEMENT
+===================================== */
+
+/* Compact Technical Journey */
+
+.technical-journey {
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.technology-grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 12px;
+    margin: 20px 0 14px;
+}
+
+.technology-item {
+    min-height: 105px;
+    padding: 13px;
+}
+
+.tech-symbol {
+    width: 32px;
+    height: 32px;
+    margin-bottom: 9px;
+}
+
+.technology-item strong {
+    font-size: 12px;
+}
+
+.technology-item small {
+    font-size: 10px;
+}
+
+.technology-note {
+    margin-bottom: 0;
+}
+
+/* Horizontal Career Goals */
+
+.goal-timeline {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    padding-left: 0;
+    margin-top: 28px;
+}
+
+.goal-timeline::before {
+    display: none;
+}
+
+.goal-item {
+    position: relative;
+    margin-bottom: 0;
+    padding: 25px;
+    border: 1px solid rgba(0, 230, 208, 0.18);
+    border-radius: 16px;
+    background: rgba(0, 230, 208, 0.035);
+    transition: 0.3s ease;
+}
+
+.goal-item:hover {
+    transform: translateY(-5px);
+    border-color: rgba(0, 230, 208, 0.5);
+    background: rgba(0, 230, 208, 0.07);
+}
+
+.goal-marker {
+    position: static;
+    margin-bottom: 18px;
+}
+
+.goal-details h4 {
+    font-size: 17px;
+}
+
+.goal-details li {
+    font-size: 12px;
+}
+
+/* Responsive */
+
+@media (max-width: 1100px) {
+    .technology-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .technology-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .goal-timeline {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .goal-item {
+        padding: 20px;
+    }
+}
 
