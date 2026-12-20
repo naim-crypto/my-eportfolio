@@ -12,61 +12,92 @@
 </head>
 <body>
   <div class="progress-bar" id="progressBar"></div>
-  <header class="site-header">
-    <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#home">Muhammad Naim 088203<span>.</span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <div class="nav-links" id="navLinks">
-        <a href="#about">About</a><a href="#careers">Careers</a><a href="#selected">My Career</a>
-        <a href="#future">Future</a><a href="#skills">Skills</a><a href="#plan">My Plan</a>
-        <a href="#reflection">Reflection</a><a class="nav-cta" href="#evidence">Evidence ↗</a>
-      </div>
+<!-- Navigation Bar -->
+<header class="navbar">
+    <a href="#home" class="brand-name">Naim Azhar <span>088203</span></a>
+
+    <nav class="nav-links">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#career">Career</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
     </nav>
-  </header>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+</header>
 
   <main>
-    <section class="hero section" id="home">
-      <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <div class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE · NETWORK SECURITY</div>
-          <p class="hero-kicker">INDIVIDUAL E-PORTFOLIO / 2026</p>
-          <h1>Securing networks.<br><span>Building trust.</span></h1>
-          <p class="hero-intro">I’m an Information Network Security student exploring how technology, continuous monitoring and practical security skills can help protect the connected world.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#about">Explore my portfolio <span>↘</span></a>
-            <a class="text-link" href="#selected">Discover my career <span>↗</span></a>
-          </div>
-          <div class="hero-meta"><span>BASED IN MALAYSIA</span><span class="meta-line"></span><span>ASPIRING NETWORK SECURITY ENGINEER</span></div>
+    <!-- Section 01: Hero -->
+<section class="hero" id="home">
+    <div class="hero-glow glow-one"></div>
+    <div class="hero-glow glow-two"></div>
+
+    <div class="hero-content reveal">
+        <p class="hero-label">
+            <span class="status-dot"></span>
+            COMPUTER SCIENCE STUDENT
+        </p>
+
+        <h1>
+            Exploring the World of
+            <span>Network Security.</span>
+        </h1>
+
+        <p class="hero-description">
+            Passionate about technology, networking, and cybersecurity.
+            Exploring how digital systems work and how they can be protected.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#about" class="btn btn-primary">
+                Explore My Portfolio <span>↗</span>
+            </a>
+
+            <a href="#portfolio" class="btn btn-outline">
+                View My Projects
+            </a>
         </div>
-        <div class="hero-art reveal">
-          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-          <div class="network-card">
-            <div class="network-top"><span>NETWORK STATUS</span><span class="live"><i></i> MONITORING</span></div>
-            <div class="network-visual">
-              <svg viewBox="0 0 420 300" role="img" aria-label="Abstract network security diagram">
-                <g class="network-lines">
-                  <path d="M210 145 L90 65 M210 145 L330 65 M210 145 L90 235 M210 145 L330 235 M90 65 L330 65 M90 235 L330 235"/>
-                  <path d="M90 65 L90 235 M330 65 L330 235 M90 65 L210 145 M330 65 L210 145"/>
-                </g>
-                <g class="nodes">
-                  <circle cx="90" cy="65" r="17"/><circle cx="330" cy="65" r="17"/>
-                  <circle cx="90" cy="235" r="17"/><circle cx="330" cy="235" r="17"/>
-                  <circle cx="210" cy="145" r="43" class="core"/>
-                </g>
-                <g class="node-icons" text-anchor="middle">
-                  <text x="90" y="70">↗</text><text x="330" y="70">⌘</text>
-                  <text x="90" y="240">◇</text><text x="330" y="240">⌁</text>
-                  <text x="210" y="154">✓</text>
-                </g>
-              </svg>
-            </div>
-            <div class="network-bottom"><div><strong>01</strong><span>SECURE BY DESIGN</span></div><div><strong>24/7</strong><span>THREAT AWARENESS</span></div></div>
-          </div>
-          <div class="floating-tag tag-top"> <span>⌁</span> NETWORK DEFENCE</div>
-          <div class="floating-tag tag-bottom"><span class="tag-dot"></span> LEARN · BUILD · SECURE</div>
+
+        <div class="hero-social">
+            <span>BASED IN MALAYSIA</span>
+            <span class="social-line"></span>
+            <span>NETWORK SECURITY</span>
         </div>
-      </div>
-      <div class="hero-scroll container"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span></div>
+    </div>
+
+    <div class="hero-visual reveal">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+        <div class="object-glow"></div>
+
+        <div class="abstract-object">
+            <div class="object-core"></div>
+            <div class="object-ring ring-one"></div>
+            <div class="object-ring ring-two"></div>
+            <div class="object-ring ring-three"></div>
+        </div>
+
+        <div class="visual-tag tag-top">
+            <span class="tag-indicator"></span>
+            DIGITAL SECURITY
+        </div>
+
+        <div class="visual-tag tag-bottom">
+            <span>01</span> / TECHNOLOGY & INNOVATION
+        </div>
+    </div>
+
+    <div class="hero-scroll">
+        <span></span>
+        SCROLL TO EXPLORE
+    </div>
+</section>
     </section>
 
     <section class="section about-section" id="about">
